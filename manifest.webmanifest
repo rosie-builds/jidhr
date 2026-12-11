@@ -1,0 +1,46 @@
+{
+  "name": "جذر — منصة رياضيات الثانوية",
+  "short_name": "جذر",
+  "description": "منصة رياضيات للثانوية العامة المصرية: دروس مشروحة، أمثلة محلولة، وتدريب بيتصحح فورًا مع حل مكتوب.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/jidhr/ar/",
+  "scope": "/jidhr/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7f2e7",
+  "theme_color": "#123b32",
+  "categories": ["education"],
+  "icons": [
+    {
+      "src": "/jidhr/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/jidhr/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/jidhr/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "تدريب",
+      "short_name": "تدريب",
+      "url": "/jidhr/ar/practice/"
+    },
+    {
+      "name": "المناهج",
+      "short_name": "المناهج",
+      "url": "/jidhr/ar/grades/"
+    }
+  ]
+}
