@@ -1,0 +1,17 @@
+{
+  "name": "jidhr",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "framer-motion": "^11.15.0",
+    "next": "^16.5.1",
+    "puppeteer-core": "^23.11.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
